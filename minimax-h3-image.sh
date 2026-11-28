@@ -269,7 +269,7 @@ main() {
         . /venv/main/bin/activate
     fi
 
-    update_comfyui
+    # update_comfyui
 
     # Clean up any leftover semaphores from previous runs
     rm -rf "$HF_SEMAPHORE_DIR"
